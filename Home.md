@@ -98,5 +98,9 @@ $ npm i --registry=https://registry.npm.taobao.org
 ```
 
 ---
+### webpack热更新太慢 大于10s
 
+build.config.js debug参数是否为false。开启sourceMap将会生成大量map文件导致代码热更新过慢。
+
+---
 ###
