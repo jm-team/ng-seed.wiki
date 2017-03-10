@@ -81,7 +81,6 @@ $ npm run dev
 ### webpack热更新配置
 1. build.config.js - `host`修改后不可随意提交，会导致其他开发人员更新后无法启动
 2. build.config.js - `port`多个项目启动时注意设置不同端口
-3. build.config.js - `debug`dev模式下，开启调试后热更新会异常的慢
 
 ### 技术架构要求
 1. 前台网站**整站**必须做图片懒加载
@@ -99,11 +98,6 @@ $ npm run dev
 ```bash
 $ npm i --registry=https://registry.npm.taobao.org
 ```
-
----
-### ~~webpack热更新太慢 大于10s~~
-
-build.config.js debug参数是否为false。开启sourceMap将会生成大量map文件导致代码热更新过慢。
 
 ---
 ### 第三方插件无法使用
