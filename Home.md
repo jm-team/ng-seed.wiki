@@ -113,4 +113,9 @@ build.config.js debug参数是否为false。开启sourceMap将会生成大量map
 var app = angular.module('app', ['ui.router', 'ngResource','pasvaz.bindonce', 'ui.bootstrap', 'jmui', 'afkl.lazyImage']);
 ```
 ---
+### 热更新服务无法启动
+
+1. 端口被占用
+2. 本地ip不匹配
+---
 ###
