@@ -1,3 +1,5 @@
+## 功能清单
+
 ### 规范文档
 * [Angularjs 项目规范](https://github.com/jm-team/ng-seed/blob/master/doc/specification.md)
 * [Restful API 设计规范](https://github.com/jm-team/ng-seed/blob/master/doc/api.md)
