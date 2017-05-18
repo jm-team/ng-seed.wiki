@@ -18,7 +18,33 @@ $ git clone https://github.com/jm-team/ng-seed.git
 $ npm i
 ```
 
-### 启动项目
+#### 启动项目
 ```bash
 $ npm run dev
+```
+
+### 发布ng-seed
+ng-seed一键发布    
+```bash
+$ yarn run seed
+```
+
+生成发布日志  
+```bash
+$ yarn run seed:changelog
+```
+
+生成jsdoc  
+```bash
+$ yarn run seed:jsdoc
+```
+
+生成authors  
+```bash
+$ yarn run seed:authors
+```
+
+更新gh-pages  
+```bash
+$ yarn run seed:site
 ```
