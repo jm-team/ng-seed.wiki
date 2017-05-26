@@ -21,9 +21,12 @@ var app = angular.module('app', ['ui.router', 'ngResource','pasvaz.bindonce', 'u
 ### yarn安装失败
 1. 强烈建议使用淘宝镜像 `yarn config set registry http://registry.npm.taobao.org`
 2. 指定node-sass的下载源 `yarn config set sass-binary-site http://npm.taobao.org/mirrors/node-sass`
-
-### phantomjs安装失败
-1. 指定phantomjs淘宝镜像 `yarn config set phantomjs_cdnurl http://npm.taobao.org/mirrors/phantomjs`
-
+3. phantomjs安装失败 指定phantomjs淘宝镜像 `yarn config set phantomjs_cdnurl http://npm.taobao.org/mirrors/phantomjs`
+4. http(s)协议导致的其他模块下载异常 http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器直接访问下载异常的模块，查看是否可以正常打开
 
 > 安装失败请删除node_modules文件夹，再重新安装。可输入｀yarn config list｀查看修改的配置项是否正确
+
+### build后代码在IE8下报错
+1. 不支持保留字作为属性，在uglify版本v2.7.0以上，配置screw_ie8为false
+2. angular未定义, 在uglify版本v2.7.0以上，对象的方法加了多余的函数名，代码混淆后替代了angular
+> 使用yarn，使用yarn，使用yarn,只要固定了webpack的版本为1.13.2,其他的uglify版本都将采用webpack依赖的uglify， 版本为v2.6.4
