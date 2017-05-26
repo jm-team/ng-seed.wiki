@@ -18,7 +18,7 @@ var app = angular.module('app', ['ui.router', 'ngResource','pasvaz.bindonce', 'u
 1. build.config.js - `host`修改后不可随意提交，会导致其他开发人员更新后无法启动
 2. build.config.js - `port`多个项目启动时注意设置不同端口
 
-### build后代码在IE8下报错
+### 代码build后,在IE8下报错
 1. 不支持保留字作为属性（`default`，`class`），在uglify版本v2.7.0以上，配置`screw_ie8: false`
 2. angular未定义, 在uglify版本v2.7.0以上，对象的方法加了多余的函数名，代码混淆后替代了angular
 3. 本地打包正常，运维打包异常
