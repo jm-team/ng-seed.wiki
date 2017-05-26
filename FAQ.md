@@ -30,4 +30,4 @@ var app = angular.module('app', ['ui.router', 'ngResource','pasvaz.bindonce', 'u
 1. 不支持保留字作为属性（`default`，`class`），在uglify版本v2.7.0以上，配置`screw_ie8: false`
 2. angular未定义, 在uglify版本v2.7.0以上，对象的方法加了多余的函数名，代码混淆后替代了angular
 3. 本地打包正常，运维打包异常
-> 使用yarn，使用yarn，使用yarn，只要固定了webpack的版本为1.13.2,其他模块都将采用webpack依赖的uglify， 版本为v2.6.4
+> 使用yarn，使用yarn，使用yarn，只要固定了webpack的版本为1.13.2，其他模块都将采用webpack依赖的uglify， 版本为v2.6.4
