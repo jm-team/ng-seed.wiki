@@ -23,6 +23,7 @@
 * 图表、云詞例子（echarts-wordCloud） IE9+!!!
 * 富文本编辑器（/ueditor）
 * 文件上传（fine-upload）
+* tree 树控件 第三方组件angular-tree-control
 
 #### 自定义组件
 * loadScript 模板内js执行指令
@@ -43,7 +44,7 @@
 * Tab 选项卡
 * tooltip 提示
 * transfer 穿梭框
-* tree 树控件 第三方组件angular-tree-control
+* carousel 轮播图
 
 ### 开发服务
 * webpack-dev-server （dev）
@@ -63,7 +64,7 @@
 * ng依赖注入自动添加 （ng-annotate-webpack-plugin）
 
 ### 部署
-* 统一配置文件，运维修改环境参数，直接打包
+* 统一配置文件，运维修改环境参数，直接yarn打包
 * 静态资源CDN分离部署
 * nginx 路由配置，解决前端单页路由的刷新问题
 * nginx 反向代理api 解决接口跨域
