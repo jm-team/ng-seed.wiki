@@ -17,6 +17,7 @@
 * 移动端浏览器等比适配 (body:min-width)
 * 公共底部延迟显示 (ng-show)
 * 搜索条件保存至URL (/search)
+* 聚贸服务侧边栏 jmtoolbar
 
 #### 第三方组件
 * 图片懒加载ng插件（lazy-image.js）
@@ -24,6 +25,7 @@
 * 富文本编辑器（/ueditor）
 * 文件上传（fine-upload）
 * tree 树控件 第三方组件angular-tree-control
+* 时间控件 Datepicker - ui-bootstrap
 
 #### 自定义组件
 * loadScript 模板内js执行指令
@@ -72,6 +74,7 @@
 * prerender.io nodejs服务提供ajax页面快照
 
 ### ng-seed脚手架功能
+* 项目目录结构，代码组织方式
 * 校验git提交备注格式(validate-commit-msg)
 * 根据备注生成发布日志
 * 根据代码注释生成jsdoc
