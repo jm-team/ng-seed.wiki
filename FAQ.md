@@ -43,5 +43,6 @@ http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器
 > 安装失败请删除node_modules文件夹，再重新安装。可输入｀yarn config list｀查看修改的配置项是否正确
 
 ### 图片裁剪
-1. 目前只支持build服务，为了方便调试可以把压缩功能先关闭，ie10+
-2. windows下推荐先安装`windows-build-tools`, 方便安装`sharp`
+1. windows下推荐先安装`windows-build-tools`, 方便安装`sharp`
+2. 目前只支持build服务，为了方便调试可以把压缩功能先关闭
+3. 因为使用的fine-upload预览只支持ie10+，要想支持ie8、9需要先上传至服务器再裁剪
