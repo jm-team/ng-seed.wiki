@@ -44,5 +44,5 @@ http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器
 
 ### 图片裁剪
 1. windows下推荐先安装`windows-build-tools`, 方便安装`sharp`
-2. 目前只支持build服务，为了方便调试可以把压缩功能先关闭
+2. 目前上传功能只有build服务支持，为了方便调试可以把压缩功能先关闭
 3. 因为使用的fine-upload预览只支持ie10+，要想支持ie8、9需要先上传至服务器再裁剪
