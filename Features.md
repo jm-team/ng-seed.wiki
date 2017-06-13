@@ -24,8 +24,9 @@
 * 图表、云詞例子（echarts-wordCloud） IE9+!!!
 * 富文本编辑器（/ueditor）
 * 文件上传（fine-upload）
-* tree 树控件 第三方组件angular-tree-control
+* 树控件 第三方组件 angular-tree-control
 * 时间控件 Datepicker - ui-bootstrap
+* 图片裁剪 cropper
 
 #### 自定义组件
 * loadScript 模板内js执行指令
