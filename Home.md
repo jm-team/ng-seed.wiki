@@ -13,6 +13,11 @@
 $ git clone https://github.com/jm-team/ng-seed.git
 ```
 
+#### 安装yarn
+```bash
+$ npm i -g yarn
+```
+
 #### 安装依赖模块package.json
 ```bash
 $ yarn
