@@ -18,7 +18,8 @@ $ git clone https://github.com/jm-team/ng-seed.git
 $ npm i -g yarn
 ```
 
-#### 安装依赖模块package.json
+#### 安装依赖模块 
+> 需要在package.json目录下
 ```bash
 $ yarn
 # or
