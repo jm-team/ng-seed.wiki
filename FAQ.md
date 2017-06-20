@@ -26,16 +26,16 @@ var app = angular.module('app', ['ui.router', 'ngResource','pasvaz.bindonce', 'u
 
 ### yarn安装失败
 1. 强烈建议使用淘宝镜像 
-```
-yarn config set registry http://registry.npm.taobao.org
+```bash
+$ yarn config set registry http://registry.npm.taobao.org
 ```
 2. 指定node-sass的下载源 
-```
-yarn config set sass-binary-site http://npm.taobao.org/mirrors/node-sass
+```bash
+$ yarn config set sass-binary-site http://npm.taobao.org/mirrors/node-sass
 ```
 3. phantomjs安装失败 指定phantomjs淘宝镜像 
-```
-yarn config set phantomjs_cdnurl http://npm.taobao.org/mirrors/phantomjs
+```bash
+$ yarn config set phantomjs_cdnurl http://npm.taobao.org/mirrors/phantomjs
 ```
 4. http(s)协议导致的其他模块下载异常   
 http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器直接访问下载异常的模块，查看是否可以正常打开
