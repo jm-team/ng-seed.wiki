@@ -44,6 +44,9 @@ http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器
 
 > 安装失败请删除node_modules文件夹，再重新安装。可输入｀yarn config list｀查看修改的配置项是否正确
 
+### 动态加载的JS require模版问题
+> 如果需要在动态加载的js 文件里引用require()模版，需要在angular 启动的时候 先行 require一次
+
 ### 图片裁剪
 1. windows下推荐先安装`windows-build-tools`, 方便安装`sharp`
 2. 目前上传功能只有build服务支持，为了方便调试可以把压缩功能先关闭
