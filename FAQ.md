@@ -46,7 +46,7 @@ $ yarn config set phantomjs_cdnurl http://npm.taobao.org/mirrors/phantomjs
 ```bash
 $ yarn upgrade node-sass
 ```
-4. http(s)协议导致的其他模块下载异常   
+5. http(s)协议导致的其他模块下载异常   
 http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器直接访问下载异常的模块，查看是否可以正常打开
 
 > 安装失败请删除node_modules文件夹，再重新安装。可输入｀yarn config list｀查看修改的配置项是否正确
