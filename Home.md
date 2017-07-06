@@ -13,7 +13,7 @@
 $ git clone https://github.com/jm-team/ng-seed.git
 ```
 
-#### 安装yarn [国内镜像](https://github.com/jm-team/ng-seed/wiki/FAQ#yarn%E5%AE%89%E8%A3%85%E5%A4%B1%E8%B4%A5)
+#### 安装yarn [常见问题](https://github.com/jm-team/ng-seed/wiki/FAQ#yarn%E5%AE%89%E8%A3%85%E5%A4%B1%E8%B4%A5)
 ```bash
 $ npm i -g yarn
 ```
