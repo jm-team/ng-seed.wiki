@@ -1,4 +1,7 @@
 ## FAQ
+### IE浏览器单点登录失效
+1. 确保haslogin请求添加时间戳，否则该请求在IE下直接走的缓存，一直保持的是未登录的状态。
+
 ### 文件名大小写导致的依赖错误
 1. 注意windows不区分大小写，而Linux系统是区分大小写的
 
@@ -38,6 +41,10 @@ $ yarn config set sass-binary-site http://npm.taobao.org/mirrors/node-sass
 3. phantomjs安装失败 指定phantomjs淘宝镜像 
 ```bash
 $ yarn config set phantomjs_cdnurl http://npm.taobao.org/mirrors/phantomjs
+```
+4. 如果node-sass报错，单独安装node-sass解决
+```bash
+$ yarn upgrade node-sass
 ```
 4. http(s)协议导致的其他模块下载异常   
 http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器直接访问下载异常的模块，查看是否可以正常打开
