@@ -45,6 +45,8 @@ $ yarn config set phantomjs_cdnurl http://npm.taobao.org/mirrors/phantomjs
 4. 如果node-sass报错，单独安装node-sass解决
 ```bash
 $ yarn upgrade node-sass
+# or
+$ npm rebuild node-sass --force
 ```
 5. http(s)协议导致的其他模块下载异常   
 http://registry.npm.taobao.org 改为 https://registry.npm.taobao.org, 浏览器直接访问下载异常的模块，查看是否可以正常打开
